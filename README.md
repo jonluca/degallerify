@@ -1,9 +1,7 @@
 # Degallerify
 
-A simple extension to convert all imgur.com/gallery/hash links to i.imgur.com/hash.jpg
+Manifest V3 migration of Chrome Web Store item `jbloaejhknfcbegnkppflnkoechohdki`.
 
-Originally developed for reddit, and best used in conjunction with [Hover Zoom +](https://github.com/extesy/hoverzoom)
+This project uses WXT to build the same extension for Chrome/Chromium, Edge, Firefox, and Safari. The legacy jQuery dependency was removed in favor of `fetch`, and dynamically inserted links are handled with a `MutationObserver`.
 
-## Author Note
-
-This was my first foray into JavaScript - the code is slow, cumbersome, and not the most efficient way of doing it. However, I am leaving it up for legacy purposes.
+Run `npm install`, then `npm run build`. Browser-specific packages are written under `.output/`.
